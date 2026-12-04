@@ -1,31 +1,50 @@
-# AUTO INSIDE - Conditions d'utilisation
+---
+title: Conditions d'utilisation / Terms of Service
+---
 
-Derniere mise a jour : 19 novembre 2026
+{% include logo.html size=64 %}
+
+# AUTO INSIDE – Conditions d'utilisation
+
+Dernière mise à jour : 4 décembre 2026
 
 ## Objet
 
-AUTO INSIDE est un outil personnel de production et de publication de videos courtes sur l'automobile. Il est utilise uniquement par son proprietaire, pour publier son propre contenu sur ses propres comptes.
+AUTO INSIDE est un outil personnel de montage et de publication de vidéos courtes sur l'automobile. Il est utilisé
+uniquement par son propriétaire, pour publier sur ses propres comptes.
 
 ## Contenus
 
-- Les videos sont produites a partir de sources documentees et de medias dont les droits sont verifies (licences libres compatibles ou contenus propres), avec attribution des auteurs.
-- Les videos utilisant une voix de synthese sont signalees comme contenu genere par IA lorsque la plateforme le permet.
-- L'utilisateur reste responsable du respect des Conditions d'utilisation et des Regles de la communaute TikTok.
+- Les vidéos sont réalisées à partir des images du propriétaire, de médias sous licence libre compatible (avec
+  attribution), ou d'images de créateurs tiers utilisées **uniquement avec leur autorisation écrite**.
+- Tant que cette autorisation n'est pas reçue, la vidéo reste un brouillon privé et n'est pas publiée.
+- Le propriétaire reste responsable du respect des Conditions d'utilisation et des Règles de la communauté de TikTok.
 
 ## Utilisation de l'API TikTok
 
-L'outil utilise uniquement les API officielles de TikTok, avec l'autorisation explicite du titulaire du compte, et uniquement pour publier ses videos et consulter leurs statistiques.
+L'outil utilise uniquement les API officielles de TikTok (Login Kit et Content Posting API), avec l'autorisation
+explicite du titulaire du compte, et uniquement pour envoyer ses propres vidéos en brouillon ou les publier sur son
+propre compte après sa validation.
 
-## Responsabilite
+## Responsabilité
 
-L'outil est fourni en l'etat, sans garantie.
+L'outil est fourni en l'état, sans garantie.
 
 ## Contact
 
-Via https://github.com/auto-inside/autoinside/issues
+Par les [tickets GitHub du projet](https://github.com/auto-inside/autoinside/issues).
 
 ---
 
 # Terms of Service (English)
 
-AUTO INSIDE is a personal tool used only by its owner to produce and publish his own short automotive videos to his own accounts through TikTok's official APIs, with the account holder's explicit authorization. Media rights are verified before use and authors are credited. AI-generated voice content is disclosed where supported. Provided as is, without warranty. Contact: https://github.com/auto-inside/autoinside/issues
+Last updated: December 4, 2026
+
+AUTO INSIDE is a personal tool used only by its owner to edit short automotive videos and publish them to the owner's
+own accounts through TikTok's official APIs (Login Kit and Content Posting API), with the account holder's explicit
+authorization. Videos use the owner's footage, media under compatible free licences (credited), or third-party footage
+used **only with the author's written permission**; until permission is received, a video stays a private draft. The
+owner remains responsible for complying with TikTok's Terms of Service and Community Guidelines. The tool is provided
+as is, without warranty. Contact: [project's GitHub issues](https://github.com/auto-inside/autoinside/issues).
+
+[Accueil / Home](./) · [Politique de confidentialité / Privacy Policy](privacy.html)
