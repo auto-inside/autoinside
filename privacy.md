@@ -1,31 +1,64 @@
-# AUTO INSIDE - Politique de confidentialite
+---
+title: Politique de confidentialité / Privacy Policy
+---
 
-Derniere mise a jour : 19 novembre 2026
+{% include logo.html size=64 %}
 
-AUTO INSIDE est un outil personnel qui permet a son proprietaire de publier, sur son propre compte TikTok, des videos courtes qu'il a lui-meme produites (histoire automobile, rallye, ingenierie).
+# AUTO INSIDE – Politique de confidentialité
 
-## Donnees utilisees
+Dernière mise à jour : 4 décembre 2026
 
-- Informations de base du compte TikTok autorise (identifiant, nom affiche), uniquement pour verifier la connexion.
-- Jetons d'acces fournis par TikTok, stockes uniquement sur l'ordinateur du proprietaire, jamais partages.
-- Statistiques des videos publiees par le proprietaire (vues, mentions J'aime, commentaires, partages), pour mesurer leurs performances.
+AUTO INSIDE est un outil de montage personnel qui permet à son propriétaire de publier des vidéos courtes sur son propre
+compte TikTok.
+
+## Données utilisées
+
+- Informations de base du compte TikTok autorisé (identifiant, nom affiché, photo de profil), uniquement pour vérifier
+  quel compte est connecté.
+- Jetons d'accès fournis par TikTok, stockés uniquement sur l'ordinateur du propriétaire et jamais partagés.
 
 ## Ce que nous ne faisons pas
 
-- Aucune vente, location ni partage de donnees avec des tiers.
-- Aucune collecte de donnees sur d'autres utilisateurs de TikTok.
-- Aucun envoi de donnees vers un serveur externe : tout reste sur l'ordinateur du proprietaire.
+- Aucune vente, location ni partage de données avec des tiers.
+- Aucune collecte de données sur d'autres utilisateurs de TikTok.
+- Aucun envoi de données vers un serveur externe : tout reste sur l'ordinateur du propriétaire.
 
 ## Suppression
 
-L'autorisation peut etre revoquee a tout moment dans les parametres TikTok (Securite > Applications autorisees).
+L'autorisation peut être révoquée à tout moment dans les paramètres TikTok (Sécurité > Applications autorisées). Les
+jetons stockés localement deviennent alors inutilisables et sont supprimés.
 
 ## Contact
 
-Via https://github.com/auto-inside/autoinside/issues
+Par les [tickets GitHub du projet](https://github.com/auto-inside/autoinside/issues).
 
 ---
 
 # Privacy Policy (English)
 
-AUTO INSIDE is a personal tool that lets its owner publish short videos he produced himself to his own TikTok account. It only uses basic profile information of the authorized account, access tokens stored locally on the owner's computer, and statistics of the owner's own videos. No data is sold, shared with third parties, or sent to external servers. Access can be revoked at any time in TikTok settings. Contact: https://github.com/auto-inside/autoinside/issues
+Last updated: December 4, 2026
+
+AUTO INSIDE is a personal editing tool that lets its owner publish short videos to the owner's own TikTok account.
+
+## Data we use
+
+- Basic information of the authorized TikTok account (open ID, display name, avatar), only to check which account is
+  connected.
+- Access tokens provided by TikTok, stored only on the owner's computer and never shared.
+
+## What we do not do
+
+- We do not sell, rent or share any data with third parties.
+- We do not collect data about other TikTok users.
+- We do not send data to any external server: everything stays on the owner's computer.
+
+## Deletion
+
+Access can be revoked at any time in TikTok settings (Security > Manage app permissions). Locally stored tokens then
+become unusable and are deleted.
+
+## Contact
+
+Through the [project's GitHub issues](https://github.com/auto-inside/autoinside/issues).
+
+[Accueil / Home](./) · [Conditions d'utilisation / Terms of Service](terms.html)
