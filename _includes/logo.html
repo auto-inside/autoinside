@@ -1,0 +1,10 @@
+{% assign s = include.size | default: 160 %}
+<div style="display:flex;justify-content:center;margin:8px 0 16px">
+<a href="./" aria-label="AUTO INSIDE" style="text-decoration:none">
+<div style="width:{{ s }}px;height:{{ s }}px;background:#101116;border-radius:{{ s | divided_by: 10 }}px;position:relative;font-family:Arial,Helvetica,sans-serif;font-weight:700;text-align:center;line-height:1">
+<div style="position:absolute;top:24%;left:0;right:0;color:#fff;font-size:{{ s | times: 0.21 | round }}px">AUTO</div>
+<div style="position:absolute;top:50%;left:0;right:0;color:#ffc800;font-size:{{ s | times: 0.17 | round }}px">INSIDE</div>
+<div style="position:absolute;top:86%;left:0;right:0;height:{{ s | divided_by: 40 | at_least: 2 }}px;background:#ffc800"></div>
+</div>
+</a>
+</div>
